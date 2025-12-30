@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Trader Signals</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <style>
+        :root { --bg: #05070a; --card: #0f172a; --accent: #3b82f6; --success: #10b981; --danger: #ef4444; }
+        body { background-color: var(--bg); color: white; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .signal-card { background: var(--card); border: 1px solid rgba(255,255,255,0.05); transition: transform 0.3s; }
+        .signal-card:hover { transform: translateY(-5px); border-color: var(--accent); }
+        .status-badge { animation: pulse 2s infinite; }
+        @keyframes pulse { 0% { opacity: 1; } 50% { opacity: 0.5; } 100% { opacity: 1; } }
+    </style>
+</head>
+<body class="p-6">
+
+    <nav class="flex justify-between items-center mb-12 animate__animated animate__fadeIn">
+        <h1 class="text-2xl font-black tracking-tighter text-blue-500">TRADING<span class="text-white">PRO</span></h1>
+        <div class="hidden md:flex space-x-6 text-sm font-medium text-gray-400">
+            <a href="#" class="hover:text-white">STOCKS</a>
+            <a href="#" class="hover:text-white">CRYPTO</a>
+            <a href="#" class="hover:text-white">FOREX</a>
+            <a href="#" class="hover:text-white">OPTIONS</a>
+        </div>
+        <button class="bg-blue-600 hover:bg-blue-700 px-5 py-2 rounded-full text-sm font-bold transition">Login with Gmail</button>
+    </nav>
+
+    <div class="max-w-7xl mx-auto">
+        <h2 class="text-xl font-bold mb-6 flex items-center gap-2">
+            <span class="w-2 h-2 bg-green-500 rounded-full status-badge"></span> Live Signals
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <div class="signal-card p-6 rounded-2xl animate__animated animate__zoomIn">
+                <div class="flex justify-between items-start mb-4">
+                    <div>
+                        <h3 class="text-lg font-bold">RELIANCE (NSE)</h3>
+                        <span class="text-xs text-blue-400 font-bold tracking-widest uppercase">Breakout Swing</span>
+                    </div>
+                    <span class="bg-green-500/10 text-green-500 text-[10px] px-2 py-1 rounded border border-green-500/20">ACTIVE</span>
+                </div>
+                
+                <div class="space-y-3 mb-6">
+                    <div class="flex justify-between text-sm"><p class="text-gray-400">ENTRY</p><p class="font-mono">₹2,950.00</p></div>
+                    <div class="flex justify-between text-sm"><p class="text-gray-400">TARGET</p><p class="font-mono text-green-400">₹3,120.00</p></div>
+                    <div class="flex justify-between text-sm"><p class="text-gray-400">STOP LOSS</p><p class="font-mono text-red-400">₹2,890.00</p></div>
+                </div>
+
+                <div class="flex justify-between items-center pt-4 border-t border-gray-800 text-[11px]">
+                    <p>HOLD: <span class="text-white">5-10 Days</span></p>
+                    <p>EST. RETURN: <span class="text-green-400">+5.7%</span></p>
+                </div>
+            </div>
+
+            <div class="signal-card p-6 rounded-2xl border-green-500/30 animate__animated animate__fadeInUp animate__delay-1s">
+                <div class="flex justify-between items-start mb-4">
+                    <div>
+                        <h3 class="text-lg font-bold">BTC / USDT</h3>
+                        <span class="text-xs text-orange-400 font-bold tracking-widest uppercase">Scalp</span>
+                    </div>
+                    <span class="bg-blue-500 text-white text-[10px] px-2 py-1 rounded font-bold">TP HIT 🚀</span>
+                </div>
+                
+                <div class="text-center py-4 bg-green-500/5 rounded-xl mb-4">
+                    <p class="text-xs text-gray-400 uppercase">Profit Confirmed</p>
+                    <p class="text-3xl font-black text-green-400">+12.4%</p>
+                </div>
+
+                <div class="text-[10px] text-gray-500 text-center">
+                    Entry: 65,200 | Exit: 67,500 | Duration: 4 Hours
+                </div>
+            </div>
+
+            <div class="signal-card p-6 rounded-2xl animate__animated animate__zoomIn animate__delay-2s">
+                <div class="flex justify-between items-start mb-4">
+                    <div>
+                        <h3 class="text-lg font-bold">NIFTY 22400 CE</h3>
+                        <span class="text-xs text-purple-400 font-bold tracking-widest uppercase">Intraday Option</span>
+                    </div>
+                    <span class="bg-gray-500/10 text-gray-500 text-[10px] px-2 py-1 rounded">PENDING</span>
+                </div>
+                
+                <div class="space-y-2 mb-6 text-sm">
+                    <div class="flex justify-between"><p class="text-gray-400">BUY ABOVE</p><p class="font-mono">145.00</p></div>
+                    <div class="flex justify-between"><p class="text-gray-400">TARGET 1</p><p class="font-mono text-blue-400">180.00</p></div>
+                    <div class="flex justify-between"><p class="text-gray-400">STOP LOSS</p><p class="font-mono text-red-400">115.00</p></div>
+                </div>
+                <button class="w-full bg-white/5 hover:bg-white/10 py-2 rounded-lg text-xs font-bold transition">View Chart</button>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="mt-20 py-10 border-t border-gray-900 text-center">
+        <p class="text-gray-600 text-[10px] max-w-md mx-auto leading-relaxed">
+            DISCLAIMER: We are not SEBI registered. All signals are for educational purposes. 
+            Cryptocurrency and Stock trading carry high market risk.
+        </p>
+    </footer>
+
+</body>
+</html>
